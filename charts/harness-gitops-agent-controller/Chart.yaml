@@ -2,8 +2,8 @@ apiVersion: v2
 name: harness-gitops-agent-controller
 description: Helm chart for the Harness GitOps Agent Kubernetes controller
 type: application
-version: 0.1.0
-appVersion: "v0.1.0"
+version: 0.1.1
+appVersion: "v0.1.1"
 kubeVersion: ">=1.25.0-0"
 keywords:
   - harness
