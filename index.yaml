@@ -683,6 +683,27 @@ entries:
     version: 1.1.0
   harness-gitops-agent-controller:
   - apiVersion: v2
+    appVersion: v0.1.1
+    created: "2026-12-10T08:38:45.160951938Z"
+    description: Helm chart for the Harness GitOps Agent Kubernetes controller
+    digest: c853c63ba62529005a8f17658cbf6c66790802adeca1a7757c89608923eeb6e3
+    home: https://github.com/harness/gitops-helm
+    keywords:
+    - harness
+    - gitops
+    - controller
+    - operator
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: harness
+    name: harness-gitops-agent-controller
+    sources:
+    - https://github.com/harness/gitops-helm
+    type: application
+    urls:
+    - harness-gitops-agent-controller-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
     appVersion: v0.1.0
     created: "2026-11-20T18:50:39.648568035Z"
     description: Helm chart for the Harness GitOps Agent Kubernetes controller
@@ -703,4 +724,4 @@ entries:
     urls:
     - harness-gitops-agent-controller-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-25T08:53:08.57331323Z"
+generated: "2026-12-10T08:38:45.161036115Z"
